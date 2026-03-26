@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <h2>My Website Header</h2>
+</header>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+    </ul>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="content">
+
+    <h2>Styled Table</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>Raisa</td>
+            <td>BCA</td>
+            <td>85</td>
+        </tr>
+        <tr>
+            <td>Aliya</td>
+            <td>Bsc</td>
+            <td>98</td>
+        </tr>
+    </table>
+
+    <!-- Relative + Absolute Example -->
+    <div class="parent">
+        Parent (relative)
+        <div class="child">Child (absolute)</div>
+    </div>
+
+    <button onclick="openModal()">Open Modal</button>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>Footer Section</p>
+</footer>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <span onclick="closeModal()" class="close">&times;</span>
+        <p>This is a centered popup modal</p>
+    </div>
+</div>
+
+<script>
+function openModal() {
+    document.getElementById("modal").style.display = "block";
+}
+
+function closeModal() {
+    document.getElementById("modal").style.display = "none";
+}
+</script>
+
+</body>
+</html>
